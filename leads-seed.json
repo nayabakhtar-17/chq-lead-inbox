@@ -1,0 +1,22 @@
+[
+  {"name": "Hamza Qureshi", "business": "Qureshi Dental Care", "platform": "facebook", "city": "Rawalpindi", "post_text": "Looking for someone to make a website for my dental clinic. Budget around PKR 40,000.", "contact": "0300-1112233"},
+  {"name": "Sara Malik", "business": "Bloom Bakes", "platform": "instagram", "city": "Lahore", "post_text": "Need a logo and a simple order page for my home bakery, anyone know a good designer?", "contact": "sara.bloom@example.com"},
+  {"name": "Usman Tariq", "business": "UT Logistics", "platform": "linkedin", "city": "Karachi", "post_text": "We are hiring a developer to build a web app for tracking our trucks. Budget $1,500.", "contact": "usman.t@example.com"},
+  {"name": "Ayesha Noor", "business": "Noor Boutique", "platform": "instagram", "city": "Islamabad", "post_text": "Just launched our winter collection! Visit our shop in F-7.", "contact": ""},
+  {"name": "Bilal Ahmed", "business": "Ahmed Motors", "platform": "facebook", "city": "Rawalpindi", "post_text": "Can anyone recommend a person for SEO? Our showroom does not show up on Google.", "contact": "0321-4445566"},
+  {"name": "Fatima Zahra", "business": "Zahra Tutors", "platform": "linkedin", "city": "", "post_text": "Thinking about starting a YouTube channel for my tuition academy someday.", "contact": ""},
+  {"name": "Kamran Iqbal", "business": "Iqbal Real Estate", "platform": "facebook", "city": "Islamabad", "post_text": "Need a website with property listings. Budget Rs. 60,000, must be done in December.", "contact": "kamran.re@example.com"},
+  {"name": "Hira Shah", "business": "Shah Skin Clinic", "platform": "instagram", "city": "Lahore", "post_text": "Looking for a marketing agency to run our Instagram ads.", "contact": ""},
+  {"name": "Danish Raza", "business": "Raza Electronics", "platform": "linkedin", "city": "Faisalabad", "post_text": "Our team visited the tech expo this week. Great experience!", "contact": "danish@example.com"},
+  {"name": "Mehwish Ali", "business": "Ali Catering", "platform": "facebook", "city": "Rawalpindi", "post_text": "Need someone for a promo video of our catering service, budget is flexible.", "contact": "0333-7778899"},
+  {"name": "Zain Abbas", "business": "Abbas Gym", "platform": "instagram", "city": "Multan", "post_text": "New machines arrived at the gym today.", "contact": ""},
+  {"name": "Nadia Hussain", "business": "Hussain Interiors", "platform": "linkedin", "city": "Karachi", "post_text": "Hiring a freelancer to redesign our website and improve SEO.", "contact": "nadia.h@example.com"},
+  {"name": "Omar Farooq", "business": "Farooq Pharmacy", "platform": "facebook", "city": "Peshawar", "post_text": "Anyone know how to get an app for home delivery of medicines?", "contact": ""},
+  {"name": "Rabia Khan", "business": "Khan Photography", "platform": "instagram", "city": "Islamabad", "post_text": "Wedding season is here, booking open for December.", "contact": "0345-1234000"},
+  {"name": "Tariq Mehmood", "business": "TM Builders", "platform": "linkedin", "city": "Lahore", "post_text": "Looking for a team to build our company website and logo. Budget $800.", "contact": "tariq.m@example.com"},
+  {"name": "Saima Javed", "business": "Javed Cafe", "platform": "facebook", "city": "", "post_text": "Thank you all for coming to our opening day!", "contact": ""},
+  {"name": "Ali Hassan", "business": "Hassan Test <img src=x onerror=alert(1)>", "platform": "facebook", "city": "Rawalpindi", "post_text": "<script>alert('xss')</script> need a website", "contact": ""},
+  {"name": "Junaid Akram", "business": "Akram Traders", "platform": "linkedin", "city": "Sialkot", "post_text": "Need a marketing plan for our export business.", "contact": "junaid@example.com"},
+  {"name": "", "business": "No Name Shop", "platform": "facebook", "city": "Lahore", "post_text": "Looking for a website.", "contact": ""},
+  {"name": "Asad Raza", "business": "Raza Fashion", "platform": "tiktok", "city": "Karachi", "post_text": "Need a logo.", "contact": ""}
+]
