@@ -1,3 +1,4 @@
+import os
 import sqlite3
 
 from scoring import score_lead
@@ -12,7 +13,8 @@ def get_connection(path):
 
 def init_db(conn):
     """Create the leads table from schema.sql (safe to run many times)."""
-    with open("schema.sql", encoding="utf-8") as f:
+    schema_path = os.path.join(os.path.dirname(__file__), "schema.sql")
+    with open(schema_path, encoding="utf-8") as f:
         conn.executescript(f.read())
     conn.commit()
 

@@ -5,6 +5,7 @@ import click
 from flask import Flask
 
 from db import get_connection, init_db, insert_lead
+from routes import bp
 from validation import validate_lead
 
 
@@ -13,6 +14,11 @@ def create_app(test_config=None):
     app.config["DATABASE"] = os.path.join(app.root_path, "leads.db")
     if test_config:
         app.config.update(test_config)  # tests pass a temporary database here
+
+    conn = get_connection(app.config["DATABASE"])
+    init_db(conn)  # make sure the table exists
+    conn.close()
+    app.register_blueprint(bp)  # the /api routes live in routes.py
 
     @app.cli.command("seed")
     def seed():

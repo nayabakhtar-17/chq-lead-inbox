@@ -16,6 +16,13 @@ def validate_lead(data):
         elif len(value.strip()) > 500:
             errors.append(f"{field} must be 500 characters or less.")
 
+    for field in ("business", "city", "contact"):
+        value = data.get(field)
+        if value is not None and not isinstance(value, str):
+            errors.append(f"{field} must be text.")
+        elif isinstance(value, str) and len(value.strip()) > 500:
+            errors.append(f"{field} must be 500 characters or less.")
+
     if data.get("platform") not in PLATFORMS:
         errors.append("platform must be one of: linkedin, instagram, facebook.")
 
