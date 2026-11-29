@@ -46,6 +46,11 @@ def method_not_allowed(e):
     return error(["Method not allowed."], 405)
 
 
+@bp.get("/")
+def home():
+    return current_app.send_static_file("index.html")
+
+
 @bp.get("/api/leads")
 def list_leads():
     sql = "SELECT * FROM leads WHERE 1 = 1"

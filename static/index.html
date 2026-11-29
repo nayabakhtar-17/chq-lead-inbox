@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Lead Inbox</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Mini Lead Inbox</h1>
+    <p>Scored leads from social media posts</p>
+  </header>
+
+  <main>
+    <section class="stats" aria-label="Statistics">
+      <div class="stat"><span class="stat-number" id="stat-total">-</span><span class="stat-name">Total</span></div>
+      <div class="stat stat-hot"><span class="stat-number" id="stat-hot">-</span><span class="stat-name">Hot</span></div>
+      <div class="stat stat-warm"><span class="stat-number" id="stat-warm">-</span><span class="stat-name">Warm</span></div>
+      <div class="stat stat-cold"><span class="stat-number" id="stat-cold">-</span><span class="stat-name">Cold</span></div>
+      <div class="stat"><span class="stat-number" id="stat-average">-</span><span class="stat-name">Average score</span></div>
+    </section>
+
+    <section class="filters" aria-label="Filters">
+      <label>Label
+        <select id="filter-label">
+          <option value="">All</option>
+          <option value="hot">Hot</option>
+          <option value="warm">Warm</option>
+          <option value="cold">Cold</option>
+        </select>
+      </label>
+      <label>Status
+        <select id="filter-status">
+          <option value="">All</option>
+          <option value="new">New</option>
+          <option value="contacted">Contacted</option>
+          <option value="won">Won</option>
+          <option value="lost">Lost</option>
+        </select>
+      </label>
+      <label>Platform
+        <select id="filter-platform">
+          <option value="">All</option>
+          <option value="linkedin">LinkedIn</option>
+          <option value="instagram">Instagram</option>
+          <option value="facebook">Facebook</option>
+        </select>
+      </label>
+      <label class="search">Search
+        <input id="filter-q" type="search" placeholder="Name, business or post text">
+      </label>
+    </section>
+
+    <div class="layout">
+      <section aria-label="Leads">
+        <p id="list-message" class="message" role="status"></p>
+        <ul id="lead-list" class="leads"></ul>
+      </section>
+
+      <aside class="card">
+        <h2>Add lead</h2>
+        <form id="lead-form" novalidate>
+          <label>Name *
+            <input name="name" type="text" maxlength="500">
+          </label>
+          <label>Business
+            <input name="business" type="text">
+          </label>
+          <label>Platform *
+            <select name="platform">
+              <option value="">Choose platform</option>
+              <option value="linkedin">LinkedIn</option>
+              <option value="instagram">Instagram</option>
+              <option value="facebook">Facebook</option>
+            </select>
+          </label>
+          <label>City
+            <input name="city" type="text">
+          </label>
+          <label>Contact
+            <input name="contact" type="text">
+          </label>
+          <label>Post text *
+            <textarea name="post_text" rows="4" maxlength="500"></textarea>
+          </label>
+          <button id="submit-button" type="submit">Add lead</button>
+          <p id="form-status" class="form-status" role="status"></p>
+          <ul id="form-errors" class="form-errors" role="alert"></ul>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
