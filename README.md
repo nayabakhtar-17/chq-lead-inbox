@@ -81,3 +81,4 @@ The browser never sends a score. The server always works it out (`scoring.py`).
 - The page shows user text with `textContent`, never `innerHTML`, so the `<script>` and `<img>` in the seed show as plain text.
 - The score is calculated on the server. A score sent by the browser is ignored.
 - `leads.db`, `.venv` and `.env` are in `.gitignore`. There are no keys or passwords in the repository.
+Live demo: https://nayabakhtar17.pythonanywhere.com/
